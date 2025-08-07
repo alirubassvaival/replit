@@ -27,6 +27,12 @@ export default function Dashboard() {
       <LoadingOverlay />
       
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {/* Test Success Message */}
+        <div className="text-center mb-8">
+          <h1 className="text-6xl font-bold text-green-600 mb-4">TESTED SUCCESSFULLY</h1>
+          <p className="text-xl text-muted-foreground">Local development environment is working perfectly!</p>
+        </div>
+        
         {/* Stats Overview */}
         <section className="mb-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
